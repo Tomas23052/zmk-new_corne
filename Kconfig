@@ -1,0 +1,23 @@
+config ZMK_AUTO_PC_MODE
+    bool "Switch back to PC mode after a long time without key presses"
+    default n
+
+if ZMK_AUTO_PC_MODE
+
+config ZMK_AUTO_PC_MODE_TIMEOUT_MIN
+    int "Minutes without key presses before switching to PC mode"
+    default 360
+
+config ZMK_AUTO_PC_MODE_PROFILE
+    int "Bluetooth profile used in PC mode"
+    default 0
+
+config ZMK_AUTO_PC_MODE_LAYER
+    int "Base layer index of PC mode"
+    default 0
+
+config ZMK_AUTO_PC_MODE_MAC_LAYER
+    int "Base layer index of Mac mode (used to tell whether Mac mode is on)"
+    default 9
+
+endif
