@@ -4,6 +4,11 @@ config ZMK_AUTO_PC_MODE
 
 if ZMK_AUTO_PC_MODE
 
+config ZMK_AUTO_PC_MODE_ON_WAKE
+    bool "Also switch to PC mode when waking from deep sleep / soft off"
+    default y
+    select HWINFO
+
 config ZMK_AUTO_PC_MODE_TIMEOUT_MIN
     int "Minutes without key presses before switching to PC mode"
     default 360
